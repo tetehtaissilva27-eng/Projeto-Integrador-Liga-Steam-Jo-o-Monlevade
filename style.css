@@ -1,0 +1,130 @@
+
+    /* ===== RESET BÁSICO — não precisa mexer ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6;
+    background-color: rgb(209, 219, 219);
+    }
+
+    /* ===== AQUI COMEÇA O QUE É SEU =====
+       Estilize o cabeçalho, o conteúdo e o rodapé.
+       Dicas de propriedades pra brincar:
+       - background, color, padding, margin
+       - text-align, font-size, font-weight
+       - max-width, border-radius
+    */
+
+    header {
+      /* TODO: cor de fundo, cor do texto, espaçamento interno (padding) */
+      background-color: #1a3d2e;
+      color: rgb(236, 237, 236);
+      padding: 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      /* TODO: tamanho da fonte, alinhamento */
+    }
+
+    main {
+      /* TODO: largura máxima, centralizar, espaçamentos */
+      max-width: 80vw;
+      margin: 1rem auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3rem;
+    }
+
+    .destaque {
+      /* TODO: este é o bloco principal da sua mensagem.
+         Faça ele se destacar visualmente do resto. */
+         text-align: center;
+         border: 1px rgb(211, 233, 211);
+         padding: 1rem;
+         background-color:rgb(119, 145, 136);
+         max-width: 50%;
+         border-radius: 1rem;
+    }
+
+    .destaque h2{
+      font-size: 1.5rem;
+      color: #eae4df;
+      word-wrap: break-word;
+    }
+ 
+    .destaque p{
+      text-align: justify;
+      color: #ccd9df;
+      font-size: 0.9rem;
+    }
+    
+    .destaque:hover{
+      background-color: #154132;
+    }
+  .destaque p:hover{
+    color:#F5EBE0;
+  }
+
+    img {
+      /* TODO: largura máxima 100%, talvez border-radius */
+      width: 200px;
+      height: 200px;
+      border-radius: 100%;
+    }
+
+    img:hover{
+      width: 280px;
+      height: 280px;
+      cursor: pointer;
+    }
+
+    form{
+      width: 50%;
+      border: 1px solid seashell;
+      border-radius: 1rem;
+      padding: 1rem;
+
+
+    }
+
+    form h2{
+      font-size: medium;
+      text-align: justify;
+      color: #F5EBE0;
+    }
+
+    form div{
+      display: flex;
+      flex-direction: column;
+      margin: 0.5rem;
+    }
+
+    form label{}
+
+    form input{}
+
+    form button{
+      width: 90%;
+      margin: 0 auto;
+      padding: 0.5rem;
+      background-color: #69816e;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #afccbd;
+      
+
+    }
+    
+
+    footer {
+      /* TODO: pequenininho, no fim, com a sua autoria */
+      background-color: #424540;
+      color: #ebebeb;
+      text-align: center;
+      padding: 1rem;
+    }
+
